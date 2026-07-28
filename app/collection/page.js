@@ -5,7 +5,7 @@ import { useSearchParams } from "next/navigation";
 import SideNavbar from "./components/SideNavbar";
 import ShoeList from "./components/ShoeList";
 import CollectionFilters from "@/Components/CollectionFilters";
-import { sidenavbarData } from "@/data/Product";
+import { sidenavbarData } from "@/data/catalogSeedData";
 
 function brandLabel(brandSlug) {
   const found = sidenavbarData.find((b) => b.brand === brandSlug);

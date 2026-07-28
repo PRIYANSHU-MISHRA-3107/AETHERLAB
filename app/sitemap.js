@@ -7,8 +7,8 @@ export default async function sitemap() {
   const routes = [
     "",
     "/collection",
-    "/lab",
-    "/technical",
+    "/about",
+    "/contact",
     "/privacy",
     "/terms",
     "/shipping",

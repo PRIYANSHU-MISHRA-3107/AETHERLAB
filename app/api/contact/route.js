@@ -1,4 +1,4 @@
-import { DBCONNECTION } from "@/lib/DbConnection";
+import { DBCONNECTION } from "@/lib/dbConnection";
 import Contact from "@/Models/Contact";
 
 export async function POST(req) {

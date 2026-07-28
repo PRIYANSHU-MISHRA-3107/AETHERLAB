@@ -1,5 +1,5 @@
 import { auth } from "@clerk/nextjs/server";
-import { DBCONNECTION } from "@/lib/DbConnection";
+import { DBCONNECTION } from "@/lib/dbConnection";
 import Order from "@/Models/Order";
 import Product from "@/Models/Product";
 

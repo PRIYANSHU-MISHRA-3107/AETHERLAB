@@ -1,4 +1,4 @@
-import { DBCONNECTION } from "@/lib/DbConnection";
+import { DBCONNECTION } from "@/lib/dbConnection";
 import Product from "@/Models/Product";
 import { getProducts, invalidateCatalogCache } from "@/lib/getProducts";
 import {

@@ -2,7 +2,7 @@
 import React from 'react';
 import Link from "next/link";
 import { ShoppingBag, Globe, Zap } from 'lucide-react';
-import { sidenavbarData } from '@/data/Product';
+import { sidenavbarData } from '@/data/catalogSeedData';
 import { SignInButton, UserButton, useAuth } from "@clerk/nextjs";
 import { useCart } from '@/Context/CartContext';
 

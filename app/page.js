@@ -1,7 +1,7 @@
-import FeatureSection from "@/Components/Features";
+import FeatureSection from "@/Components/FeatureSection";
 import Footer from "@/Components/Footer";
-import Hero from "@/Components/Hero"; 
-import Purchase from "@/Components/Purchase";
+import Hero from "@/Components/FinalHero"; 
+import Purchase from "@/Components/CyberPurchase";
 import Showcase from "@/Components/Showcase";
 import React from "react";
 

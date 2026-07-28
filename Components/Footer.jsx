@@ -75,8 +75,8 @@ const Footer = () => {
           <div className="space-y-4">
             <p className="text-[10px] font-black uppercase tracking-widest opacity-30">Company</p>
             <ul className="space-y-2 text-xs font-bold uppercase tracking-tighter text-gray-400">
-              <li><Link href="/lab" className="hover:text-white">About</Link></li>
-              <li><Link href="/technical" className="hover:text-white">Contact</Link></li>
+              <li><Link href="/about" className="hover:text-white">About</Link></li>
+              <li><Link href="/contact" className="hover:text-white">Contact</Link></li>
               <li><Link href="/privacy" className="hover:text-white">Privacy</Link></li>
               <li><Link href="/terms" className="hover:text-white">Terms</Link></li>
               <li><Link href="/shipping" className="hover:text-white">Shipping</Link></li>

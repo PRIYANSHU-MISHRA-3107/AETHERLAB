@@ -48,8 +48,8 @@ const FinalHero = () => {
   // Define your navigation routes
   const navLinks = [
     { name: "collection", href: "/collection" },
-    { name: "Contact Us", href: "/technical" },
-    { name: "about us", href: "/lab" },
+    { name: "Contact Us", href: "/contact" },
+    { name: "about us", href: "/about" },
   ];
 
   return (
@@ -142,7 +142,7 @@ const FinalHero = () => {
               <Link href="/collection" className="bg-white text-black px-10 py-5 rounded-full text-[11px] font-black uppercase tracking-[0.2em] shadow-2xl hover:bg-[#52FBF7] transition-all hover:scale-105 active:scale-95 flex items-center gap-3">
                 Shop Now <ArrowRight size={18} />
               </Link>
-              <Link href="/lab" className="group flex items-center gap-3 text-white">
+              <Link href="/about" className="group flex items-center gap-3 text-white">
                 <span className="text-[10px] font-black uppercase tracking-widest border-b-2 border-transparent group-hover:border-white transition-all">Our Story</span>
               </Link>
             </div>
